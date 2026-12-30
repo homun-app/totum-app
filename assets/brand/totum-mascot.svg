@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- La mascotte di Totum: corpo quasi circolare, due occhi verticali. -->
+  <!-- La geometria è quella del mockup (totum-design, src/components/totum/brand.tsx, -->
+  <!-- `Mascot`) e lo stesso disegno che l'app fa in lib/widgets/brand.dart. -->
+  <!-- I colori sono quelli del sito di Totum (homun.app/totum): il corpo è il lime -->
+  <!-- `#C6F91F` (la variabile lime di family.css), gli occhi l'inchiostro `#0B0F0E` -->
+  <!-- (lime ink), gli stessi nei due temi. -->
+  <!-- Da qui tool/icons.sh ricava icone e schermate d'avvio di ogni piattaforma: -->
+  <!-- il corpo occupa 46 unità (da 9 a 55) del viewBox 64. -->
+  <g id="mascot">
+    <path id="body" fill="#C6F91F" d="M32 9c13.5 0 23 9.3 23 22.4C55 45 45.3 55 32 55S9 45 9 31.4C9 18.3 18.5 9 32 9z"/>
+    <rect id="eye-left" fill="#0B0F0E" x="23" y="23" width="5" height="11" rx="2.5"/>
+    <rect id="eye-right" fill="#0B0F0E" x="36" y="23" width="5" height="11" rx="2.5"/>
+  </g>
+</svg>

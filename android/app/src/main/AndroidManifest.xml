@@ -1,0 +1,135 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Per cercare subito il computer quando la rete cambia; non chiede nulla
+         alla persona. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <!-- La dettatura usa il riconoscimento vocale del telefono, che ascolta
+         dal microfono. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <!-- Le notifiche: da Android 13 il permesso si chiede al telefono dopo il
+         primo pairing riuscito, mai al primo avvio. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <!-- Il servizio in primo piano delle notifiche tiene vivo il processo, e
+         con lui il canale al computer, mentre l'app è in background. Il tipo è
+         `connectedDevice`: il collegamento di rete al computer. Da Android 14
+         va dichiarato in `<service>` con il suo permesso; `CHANGE_NETWORK_STATE`
+         è il prerequisito che il tipo richiede in manifest (l'app non cambia
+         nulla dello stato di rete). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <!-- Pochi secondi per volta: chi ha finito e la linea che si riapre non
+         aspettano il prossimo risveglio del telefono (`LineAlarm.kt`). -->
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <!-- Un promemoria in programma resta anche se il telefono si riavvia. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <application
+        android:label="@string/app_name"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="false"
+        android:localeConfig="@xml/locales_config">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <!-- «Apri sul telefono» dall'orologio: porta l'app davanti e basta,
+                 l'indirizzo non dice altro e Flutter non lo legge. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="totum" android:host="apri"/>
+            </intent-filter>
+            <meta-data
+                android:name="flutter_deeplinking_enabled"
+                android:value="false" />
+        </activity>
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+        <!-- L'orologio che chiede i lavori e manda le risposte. Lo chiama solo il sistema, e
+             soltanto per la stessa app, con la stessa firma. -->
+        <service
+            android:name=".WatchAsks"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.gms.wearable.MESSAGE_RECEIVED"/>
+                <data
+                    android:scheme="wear"
+                    android:host="*"
+                    android:path="/totum/ask"/>
+                <data
+                    android:scheme="wear"
+                    android:host="*"
+                    android:path="/totum/act"/>
+            </intent-filter>
+        </service>
+        <!-- Il servizio in primo piano del plugin delle notifiche: la notifica
+             fissa «Totum è collegato al computer» e il processo in vita in
+             background. Resta anche quando la persona toglie l'app dalle
+             recenti: il motore non va via con l'attività. Si spegne togliendo
+             gli avvisi nelle impostazioni dell'app. -->
+        <service
+            android:name="com.dexterous.flutterlocalnotifications.ForegroundService"
+            android:exported="false"
+            android:stopWithTask="false"
+            android:foregroundServiceType="connectedDevice" />
+        <!-- La sveglia che guarda la linea col computer mentre il telefono dorme. -->
+        <receiver
+            android:name=".LineRings"
+            android:exported="false" />
+        <!-- I promemoria del plugin: all'ora scelta, e di nuovo in programma
+             dopo un riavvio o un aggiornamento dell'app. -->
+        <receiver
+            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver"
+            android:exported="false" />
+        <receiver
+            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationBootReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <!-- Il servizio di riconoscimento vocale del telefono (dettatura):
+             da Android 11 serve dichiararlo per poterlo trovare. -->
+        <intent>
+            <action android:name="android.speech.RecognitionService"/>
+        </intent>
+        <!-- L'app dell'agente, per aprirla da una chat che Totum segue
+             soltanto (`lib/state/other_app.dart`). -->
+        <package android:name="com.anthropic.claude"/>
+    </queries>
+</manifest>

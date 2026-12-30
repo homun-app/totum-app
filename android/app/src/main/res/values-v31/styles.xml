@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ disegna da sé la schermata d'avvio, prima che il processo
+     esista, leggendo questi attributi dal tema dell'attività: lo sfondo del
+     tema e la mascotte (drawable/ic_splash.xml, 288 dp con il corpo entro il
+     cerchio di 192 che il sistema mostra). Quando la finestra dell'attività
+     appare, sotto c'è drawable/launch_background.xml, lo stesso sfondo con la
+     stessa mascotte nello stesso posto: il passaggio non si vede. Flutter poi
+     passa al NormalTheme (meta-data io.flutter.embedding.android.NormalTheme).
+
+     Serve anche la copia in values-night-v31: fra values-night e values-v31
+     il sistema sceglie values-night, e altrimenti col tema scuro questi
+     attributi non si leggerebbero. -->
+<resources>
+    <style name="LaunchTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+        <item name="android:windowSplashScreenBackground">@color/totum_splash_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash</item>
+    </style>
+</resources>

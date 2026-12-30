@@ -1,0 +1,8 @@
+/* Le domande dei permessi, nella lingua di questa cartella. Generate
+   dagli ARB con `dart run tool/l10n_platform.dart`: non modificare. */
+
+"NSCameraUsageDescription" = "カメラはペアリングのQRコードを読み取るために使います。";
+"NSFaceIDUsageDescription" = "Face IDはこのデバイスでTotumのロックを解除するために使います。";
+"NSLocalNetworkUsageDescription" = "Totumは、デーモンを実行しているコンピュータに接続するためにローカルネットワークを使います。";
+"NSMicrophoneUsageDescription" = "マイクは、エージェントへの返信や新しいタスクの指示をTotumに音声入力するために使います。";
+"NSSpeechRecognitionUsageDescription" = "端末の音声認識が、エージェント向けに話した内容をテキストに変換します。端末が対応している場合、音声が端末の外に出ることはありません。";

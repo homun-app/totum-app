@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- L'icona a tema di Android 13+: una sola silhouette, con gli occhi come
+     buchi (evenOdd); il sistema la tinge con il colore dello sfondo. Generato
+     da tool/icons.sh da assets/brand/totum-mascot.svg: non modificare. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="22"
+        android:translateY="22">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M32 9c13.5 0 23 9.3 23 22.4C55 45 45.3 55 32 55S9 45 9 31.4C9 18.3 18.5 9 32 9z M23,25.5a2.5,2.5 0 0 1 5,0v6a2.5,2.5 0 0 1 -5,0z M36,25.5a2.5,2.5 0 0 1 5,0v6a2.5,2.5 0 0 1 -5,0z" />
+    </group>
+</vector>

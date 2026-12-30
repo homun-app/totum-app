@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Il primo piano dell'icona adattiva: la mascotte al centro dell'area visibile
+     (72 dp su 108), il corpo a 46 di quei 72 come nell'icona di iOS. Generato
+     da tool/icons.sh da assets/brand/totum-mascot.svg: non modificare. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="22"
+        android:translateY="22">
+        <path
+            android:fillColor="#FFC6F91F"
+            android:pathData="M32 9c13.5 0 23 9.3 23 22.4C55 45 45.3 55 32 55S9 45 9 31.4C9 18.3 18.5 9 32 9z" />
+        <path
+            android:fillColor="#FF0B0F0E"
+            android:pathData="M23,25.5a2.5,2.5 0 0 1 5,0v6a2.5,2.5 0 0 1 -5,0z" />
+        <path
+            android:fillColor="#FF0B0F0E"
+            android:pathData="M36,25.5a2.5,2.5 0 0 1 5,0v6a2.5,2.5 0 0 1 -5,0z" />
+    </group>
+</vector>

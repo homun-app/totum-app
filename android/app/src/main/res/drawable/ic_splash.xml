@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- L'icona della schermata d'avvio (Android 12+, values-v31/styles.xml; prima,
+     drawable/launch_background.xml): la mascotte da sola, 288 dp con il corpo
+     entro il cerchio di 192. Generato da tool/icons.sh da
+     assets/brand/totum-mascot.svg: non modificare. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <group
+        android:translateX="43.8272"
+        android:translateY="43.8272"
+        android:scaleX="3.1304"
+        android:scaleY="3.1304">
+        <path
+            android:fillColor="#FFC6F91F"
+            android:pathData="M32 9c13.5 0 23 9.3 23 22.4C55 45 45.3 55 32 55S9 45 9 31.4C9 18.3 18.5 9 32 9z" />
+        <path
+            android:fillColor="#FF0B0F0E"
+            android:pathData="M23,25.5a2.5,2.5 0 0 1 5,0v6a2.5,2.5 0 0 1 -5,0z" />
+        <path
+            android:fillColor="#FF0B0F0E"
+            android:pathData="M36,25.5a2.5,2.5 0 0 1 5,0v6a2.5,2.5 0 0 1 -5,0z" />
+    </group>
+</vector>

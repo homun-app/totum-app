@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Il nome lo legge il sistema, non il codice: senza `keep` la versione da pubblicare lo toglierebbe. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@array/android_wear_capabilities">
+    <!-- Dice all'orologio che questo è il telefono con Totum: quando si allontana, il quadrante lo sa. -->
+    <string-array name="android_wear_capabilities" translatable="false">
+        <item>totum_telefono</item>
+    </string-array>
+</resources>

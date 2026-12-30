@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- L'icona: la mascotte lime sul fondo della banda scura del sito di Totum -->
+  <!-- (`#161616`, la variabile term di global.css), a tutto campo. Il fondo non è -->
+  <!-- il `background` del tema scuro: è la banda del sito, uguale nel chiaro e -->
+  <!-- nello scuro. -->
+  <!-- iOS e Android ritagliano da sé gli angoli, quindi qui nessun angolo e nessuna -->
+  <!-- trasparenza (l'App Store non le accetta). Il corpo occupa 46 parti su 72, -->
+  <!-- lo stesso rapporto dell'icona adattiva di Android (46 dp su 72 dp visibili). -->
+  <!-- Non ripete il disegno: lo prende dalla sorgente unica, totum-mascot.svg. -->
+  <rect width="1024" height="1024" fill="#161616"/>
+  <use href="totum-mascot.svg#mascot" transform="translate(56.8889 56.8889) scale(14.22222)"/>
+</svg>

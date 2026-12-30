@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Le lingue dell'app, per le impostazioni del telefono: da Android 13
+     l'elenco delle lingue per app («Impostazioni → App → Totum → Lingua»)
+     mostra queste, e la scelta che si fa lì arriva all'app come lingua del
+     telefono, che con «Sistema» l'app segue. Stesso elenco di
+     CFBundleLocalizations su iOS; i testi vengono tutti dagli ARB. -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en"/>
+    <locale android:name="it"/>
+    <locale android:name="es"/>
+    <locale android:name="fr"/>
+    <locale android:name="de"/>
+    <locale android:name="pt-BR"/>
+    <locale android:name="ja"/>
+    <locale android:name="zh-Hans"/>
+    <locale android:name="ko"/>
+</locale-config>

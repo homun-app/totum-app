@@ -1,0 +1,13 @@
+# Le lingue dell'app. I file ARB stanno in `lib/l10n/` con il modello inglese;
+# `flutter pub get` (o `flutter gen-l10n`) scrive `AppLocalizations` in
+# `lib/l10n/generated/`, che è committato così `flutter test --no-pub` e
+# `flutter build apk --debug --no-pub` girano anche su un checkout fresco.
+# Per aggiungere una lingua basta un nuovo `app_<lingua>.arb` con le stesse
+# chiavi: la prova `test/l10n/arb_parity_test.dart` vieta chiavi diverse o
+# valori vuoti.
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-dir: lib/l10n/generated
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false

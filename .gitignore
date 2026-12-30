@@ -1,0 +1,13 @@
+.dart_tool/
+build/
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.DS_Store
+
+# Le golden che non corrispondono lasciano qui le immagini del confronto.
+/test/failures/
+
+# Le chiavi di firma non entrano mai nel repo.
+*.p12
+/test/**/failures/

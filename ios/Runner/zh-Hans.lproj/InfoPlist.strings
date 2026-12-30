@@ -1,0 +1,8 @@
+/* Le domande dei permessi, nella lingua di questa cartella. Generate
+   dagli ARB con `dart run tool/l10n_platform.dart`: non modificare. */
+
+"NSCameraUsageDescription" = "相机用于扫描配对二维码。";
+"NSFaceIDUsageDescription" = "面容 ID 用于在此设备上解锁 Totum。";
+"NSLocalNetworkUsageDescription" = "Totum 使用本地网络连接到运行守护进程的电脑。";
+"NSMicrophoneUsageDescription" = "麦克风用于向 Totum 口述给智能体的回复和新任务的指令。";
+"NSSpeechRecognitionUsageDescription" = "手机的语音识别会把你说给智能体的内容转成文字。在手机支持的情况下，语音不会离开设备。";

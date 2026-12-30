@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Le parole che Android mostra fuori dall'interfaccia Flutter. Il nome
+     dell'app è lo stesso in tutte le lingue; le altre (i canali delle
+     notifiche, la notifica fissa del servizio) le dice Flutter, negli ARB. -->
+<resources>
+    <string name="app_name">Totum</string>
+</resources>

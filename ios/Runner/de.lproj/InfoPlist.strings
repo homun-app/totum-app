@@ -1,0 +1,8 @@
+/* Le domande dei permessi, nella lingua di questa cartella. Generate
+   dagli ARB con `dart run tool/l10n_platform.dart`: non modificare. */
+
+"NSCameraUsageDescription" = "Die Kamera dient zum Lesen des Kopplungs-QR-Codes.";
+"NSFaceIDUsageDescription" = "Face ID dient zum Entsperren von Totum auf diesem Gerät.";
+"NSLocalNetworkUsageDescription" = "Totum nutzt das lokale Netzwerk, um sich mit dem Computer zu verbinden, auf dem der Daemon läuft.";
+"NSMicrophoneUsageDescription" = "Das Mikrofon dient dazu, Totum deine Antworten an die Agenten und die Anweisungen für neue Aufgaben zu diktieren.";
+"NSSpeechRecognitionUsageDescription" = "Die Spracherkennung des Telefons macht aus dem, was du für die Agenten diktierst, Text. Wenn das Telefon es zulässt, verlässt deine Stimme das Gerät nicht.";

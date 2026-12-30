@@ -1,0 +1,8 @@
+{
+  "description": "Vettori dorati della cerimonia SPAKE2+ P-256 di D12, prodotti e verificati dal repository pubblico del daemon. Nessun segreto reale.",
+  "file": "d12-pairing-vectors-v1.json",
+  "path": "crates/totum-daemon/tests/fixtures/d12-pairing-vectors-v1.json",
+  "repository": "https://github.com/homun-app/totum-daemon",
+  "revision": "f299182a540e31e87d4bcba817cd3c0ba74aff67",
+  "sha256": "47ae8567371ce3feea45aa7f0839966dedb2a404d450777f72fa459a680debd3"
+}

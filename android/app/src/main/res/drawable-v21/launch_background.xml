@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lo sfondo della finestra mentre Flutter si prepara al primo fotogramma
+     (il LaunchTheme): il `background` del tema, chiaro o scuro com'è il
+     telefono (values/colors.xml e values-night/colors.xml), con la mascotte
+     al centro. La stessa immagine, nello stesso posto, di quella che Android
+     12+ mostra prima da values-v31/styles.xml. Su Android 12 e precedenti è
+     l'unica schermata d'avvio. Identico a drawable/launch_background.xml. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/totum_splash_background" />
+    <!-- Senza gravity il vettore si stenderebbe a tutta la finestra. -->
+    <item
+        android:drawable="@drawable/ic_splash"
+        android:gravity="center" />
+</layer-list>

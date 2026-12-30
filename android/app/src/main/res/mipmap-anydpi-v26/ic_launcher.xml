@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- L'icona adattiva (Android 8+): il launcher la maschera come vuole (tonda,
+     squircle, quadrata) e mostra i 72 dp centrali dei 108. Il fondo è lo stesso
+     col tema chiaro e con quello scuro; il primo piano e l'icona a tema di
+     Android 13+ sono in drawable/, generati da tool/icons.sh dalle SVG in
+     assets/brand/. Prima di Android 8 valgono i PNG in mipmap-*. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground" />
+    <!-- Android 13+ la tinge con il colore dello sfondo; prima viene ignorata. -->
+    <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
+</adaptive-icon>

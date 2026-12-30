@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Le risorse nominate soltanto dal codice Dart: senza questo elenco l'app
+     compatta le perde, e le notifiche non arrivano. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_notification" />

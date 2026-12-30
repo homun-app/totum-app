@@ -1,0 +1,326 @@
+{
+  "spiega": "I casi di chi aspetta la persona, uguali per il telefono e per il Mac: `lib/logic/waiting.dart` e `apps/desktop/src/works/waiting.ts` li superano entrambi. Il file è lo stesso nei due archivi: si cambia in tutti e due.",
+  "casi": [
+    {
+      "nome": "permesso, domanda ed errore aspettano di sicuro, gli altri no",
+      "passi": [
+        {
+          "ms": 0,
+          "lavori": [
+            "work:working",
+            "perm:approval",
+            "ask:input",
+            "err:error",
+            "done:completed",
+            "rest:paused"
+          ],
+          "certi": [
+            "perm",
+            "ask",
+            "err"
+          ],
+          "forse": [],
+          "altri": [
+            "work",
+            "done",
+            "rest"
+          ],
+          "titolo": [
+            3,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "chi forse aspetta sta dopo chi aspetta di sicuro",
+      "passi": [
+        {
+          "ms": 0,
+          "lavori": [
+            "m:working:forse",
+            "w:working",
+            "s:input"
+          ],
+          "certi": [
+            "s"
+          ],
+          "forse": [
+            "m"
+          ],
+          "altri": [
+            "w"
+          ],
+          "titolo": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "chi chiede qualcosa di certo non è anche un forse",
+      "passi": [
+        {
+          "ms": 0,
+          "lavori": [
+            "a:approval:forse"
+          ],
+          "certi": [
+            "a"
+          ],
+          "forse": [],
+          "altri": [],
+          "titolo": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "un errore di ore fa non chiama più",
+      "passi": [
+        {
+          "ms": 0,
+          "lavori": [
+            "e:error:vecchio",
+            "w:working"
+          ],
+          "certi": [],
+          "forse": [],
+          "altri": [
+            "e",
+            "w"
+          ],
+          "titolo": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "nessuno aspetta",
+      "passi": [
+        {
+          "ms": 0,
+          "lavori": [
+            "w:working",
+            "d:completed"
+          ],
+          "certi": [],
+          "forse": [],
+          "altri": [
+            "w",
+            "d"
+          ],
+          "titolo": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "se di uno non si sa a che punto è non si dice che niente aspetta",
+      "passi": [
+        {
+          "ms": 0,
+          "lavori": [
+            "w:working",
+            "x:unknown"
+          ],
+          "certi": [],
+          "forse": [],
+          "altri": [
+            "w",
+            "x"
+          ],
+          "titolo": null
+        }
+      ]
+    },
+    {
+      "nome": "mentre l'elenco si riempie vale l'ordine di sempre, poi chi arriva va in fondo",
+      "passi": [
+        {
+          "ms": 0,
+          "lavori": [
+            "b:input",
+            "a:input"
+          ],
+          "certi": [
+            "b",
+            "a"
+          ],
+          "forse": [],
+          "altri": [],
+          "titolo": [
+            2,
+            0
+          ]
+        },
+        {
+          "ms": 1000,
+          "lavori": [
+            "a:input",
+            "b:input"
+          ],
+          "certi": [
+            "a",
+            "b"
+          ],
+          "forse": [],
+          "altri": [],
+          "titolo": [
+            2,
+            0
+          ]
+        },
+        {
+          "ms": 5000,
+          "lavori": [
+            "c:input",
+            "b:input",
+            "a:input"
+          ],
+          "certi": [
+            "a",
+            "b",
+            "c"
+          ],
+          "forse": [],
+          "altri": [],
+          "titolo": [
+            3,
+            0
+          ]
+        },
+        {
+          "ms": 6000,
+          "lavori": [
+            "c:input",
+            "b:input",
+            "a:working"
+          ],
+          "certi": [
+            "b",
+            "c"
+          ],
+          "forse": [],
+          "altri": [
+            "a"
+          ],
+          "titolo": [
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "chi da forse diventa certo sale, e gli altri restano dove sono",
+      "passi": [
+        {
+          "ms": 0,
+          "lavori": [
+            "s:input",
+            "m:working:forse",
+            "n:working:forse"
+          ],
+          "certi": [
+            "s"
+          ],
+          "forse": [
+            "m",
+            "n"
+          ],
+          "altri": [],
+          "titolo": [
+            1,
+            2
+          ]
+        },
+        {
+          "ms": 9000,
+          "lavori": [
+            "n:input",
+            "s:input",
+            "m:working:forse"
+          ],
+          "certi": [
+            "s",
+            "n"
+          ],
+          "forse": [
+            "m"
+          ],
+          "altri": [],
+          "titolo": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "una domanda lasciata senza risposta non aspetta, finché non torna",
+      "passi": [
+        {
+          "ms": 0,
+          "lavori": [
+            "a:input",
+            "b:input:lasciata"
+          ],
+          "certi": [
+            "a"
+          ],
+          "forse": [],
+          "altri": [
+            "b"
+          ],
+          "titolo": [
+            1,
+            0
+          ]
+        },
+        {
+          "ms": 5000,
+          "lavori": [
+            "a:input:lasciata",
+            "b:input:lasciata"
+          ],
+          "certi": [],
+          "forse": [],
+          "altri": [
+            "a",
+            "b"
+          ],
+          "titolo": [
+            0,
+            0
+          ]
+        },
+        {
+          "ms": 9000,
+          "lavori": [
+            "a:input:lasciata",
+            "b:input"
+          ],
+          "certi": [
+            "b"
+          ],
+          "forse": [],
+          "altri": [
+            "a"
+          ],
+          "titolo": [
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

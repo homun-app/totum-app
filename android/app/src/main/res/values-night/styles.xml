@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Il tema della finestra Android mentre il processo parte, col tema
+         scuro del telefono. Lo sfondo è drawable/launch_background.xml: lo
+         sfondo del tema (values-night/colors.xml) con la mascotte al centro.
+         Flutter lo toglie quando disegna il primo fotogramma. -->
+    <style name="LaunchTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Il tema della finestra appena il processo è partito: vale mentre
+         l'interfaccia di Flutter si prepara e, sotto di essa, mentre gira.
+         Lo sfondo è lo stesso colore dell'avvio, così non c'è alcun lampo.
+
+         Usato solo dall'embedding V2 di Flutter su Android. -->
+    <style name="NormalTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/totum_splash_background</item>
+    </style>
+</resources>

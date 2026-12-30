@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- I colori del marchio fuori da Flutter. Gli stessi token di
+     lib/theme/totum_theme.dart (TotumColors): la prova
+     test/platform/brand_icons_test.dart li confronta. Generati da tool/icons.sh. -->
+<resources>
+    <!-- Il `background` del tema chiaro: la schermata d'avvio e la finestra. -->
+    <color name="totum_splash_background">#F3F4F2</color>
+    <!-- La banda scura del sito (`totumBand`): il fondo dell'icona adattiva,
+         uguale col tema chiaro e con quello scuro. -->
+    <color name="ic_launcher_background">#161616</color>
+</resources>

@@ -1,0 +1,33 @@
+{
+  "repository": "https://github.com/homun-app/totum-daemon",
+  "commit": "afebb46dd4e43d9fb1054af337b03a1ca3d4de92",
+  "root": "crates/totum-contract/tests/fixtures",
+  "files": {
+    "incompatible/adapter-hello-v2.json": "f62fc1ade2bf3e0fdd31f54ad79db6825a18c4cc72d0e771fb1c130aba8ee93d",
+    "invalid/command-receipt-session-id-early.json": "76ea14e6739c8331c2c72009e81b6d1cddb1431d95a80b6ed48f1eed95cd28dc",
+    "valid/admin-status-report.json": "1bc7ca4b87843a8d3294fbd00c9513d14af51f5ac4611238557ab0774b2780ed",
+    "valid/command-lookup-result.json": "f1516cba8546449fc2ccb7ef70f7d47cadde6c2191cc39ff8c4de8cbb8b57955",
+    "valid/command-lookup.json": "ea61eb649efa2080b52b586ff4fcc3c286a9a581c825412241457722e96b682b",
+    "valid/command-receipt-rejected-confirmation-required.json": "8c18ed91950b4a3ac3801e1d772af1fa9a048d4e94c920d66ede1c0d128c5931",
+    "valid/command-receipt-rejected-permission-denied.json": "346396cabb3a02569072fa9543aa8ebe82946a62bccc45aced36f53ab80c7556",
+    "valid/command-receipt-start-session.json": "13db8842b08cfdf53fb0b594f8868690f0ef73bc01d61539d6c726e3fa030d71",
+    "valid/command-receipt.json": "78bf1785d5b80f4b7e0660590df5ed5130fbb5ab67725989c88ce7a67f3c7235",
+    "valid/command-submit.json": "853fbc1831f84f68ca14915bbde85b2b7e5af7f53430fa8d8366d56eb1a5bf0a",
+    "valid/discovery-hint.json": "9a2879568ecdcfe560af23d03257a0416edd7713548d17f541be5a53f45fdf6d",
+    "valid/error.json": "5edeb6c6660a5e97350a5c58440f090910a1adc2f0d7290a1a91090c67dbb4df",
+    "valid/heartbeat.json": "ee5be78eed7fcda3f86a51364724ddfd43e2e4dc8aee097bee67a678085e351b",
+    "valid/list-projects.json": "0a2ebeb318593ba7366febda8cc2d4da9aa557e98d93a9f01930217c57f5b86b",
+    "valid/project-list.json": "1d79d7b3dc353e8a0ee5be3ed3c387f40a013e4084ffb694008bfb16b7e96217",
+    "valid/request-update.json": "50e295fe6145afa1d3dcec556724c33dcf95b35d5af72eade3a62946c3e76cb7",
+    "valid/resync-required.json": "bd288e77b9d08f0bad417b44855a2bd7c8043e2101bd8416cfb11342f1756c39",
+    "valid/session-update-ended.json": "e03c5488fc7da04f8ce0a1691839b48841ec6637bad0fe4aaf94842692785f06",
+    "valid/session-update.json": "0ec4077499dd0d6449129953ef91d95ed65b9a2a17a7a5eb10b5c1cef8c341c4",
+    "valid/start-session.json": "b2bc5e1c92837e87898c12f855a5096de950b5597fbc2186f4103caa8b54c934",
+    "valid/stream-delivery.json": "ba372cd24f8cd387d03bfc347f7809c38bfaff88a093dfb1826dc816caab1fb7",
+    "valid/stream-open-fresh.json": "bb2c3ab6ef893bcf9eabb0d3f82fdf06dc3243d3501d49fa518d76edf5152d32",
+    "valid/stream-open.json": "7d3a508ece541ca76e8fc348ea1534e37f3a00035e25db6758d14b0cc4ae46f4",
+    "valid/stream-resumed.json": "8a7296a32d5a934f62fbd7f0409e88b5555e826c4014d2fe3bedb5665c703373",
+    "valid/stream-snapshot-part.json": "2caa91c864e705eb8089c729a4d912e00943ed7e8e1091132c2955b603aac7c6",
+    "valid/stream-snapshot.json": "7ce6e61e5a0edd1082e64a54d7177ffbd7cb2138f45973c83977c247ac5ab568"
+  }
+}
